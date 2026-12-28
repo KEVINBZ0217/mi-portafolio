@@ -1,275 +1,240 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MI PORTAFOLIO KEVIN</title>
+    <title>Portafolio de Kevin Ballesteros</title>
+    <meta name="description" content="Kevin Ballesteros, desarrollador de software en Girardot, Colombia. Páginas web, paneles administrativos, APIs y automatizaciones." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=League+Spartan:wght@600;700;800&display=swap" />
     <link rel="stylesheet" href="./style/index.css" />
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
   </head>
   <body>
-    <header>
-      <div class="menu">
-        <div class="nombre">
-          <h3>KEVIN</h3>
-        </div>
-        <div class="opciones">
-          <div class="cont_opciones">
-            <ul>
-              <li><a href="#inicio">Inicio</a></li>
-              <li><a href="#sobre_mi">Sobre Mi</a></li>
-              <li><a href="#proyectos">Proyectos</a></li>
-              <li><a href="#habilidad">Habilidades</a></li>
-              <li><a href="#formWhatsapp">Contacto</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="plataformas">
-          <div class="cont_plataformas">
-            <ul>
-              <li class="github">
-                <a
-                  href="https://github.com/KEVINBZ0217?tab=repositories"
-                  target="_blank"
-                  class="github-link"
-                >
-                  <i class="bx bxl-github"></i>
-                </a>
-              </li>
-              <li class="linkedin">
-                <a
-                  href="https://www.linkedin.com/in/kevin-javier-ballesteros-zarate-a624091a9"
-                  target="_blank"
-                  class="linkedin-link"
-                >
-                  <i class="bx bxl-linkedin"> </i>
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <header class="menu">
+      <a class="marca" href="#inicio">Kevin Ballesteros</a>
+      <button id="abrir-menu" type="button" aria-expanded="false" aria-controls="enlaces">Menú</button>
+      <nav id="enlaces">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidad">Habilidades</a>
+        <a href="#sobre_mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
     </header>
 
-    <main id="inicio">
-      <div class="cont_main">
-        <div class="figura2">
-          <div class="texto_presentacion">
-            <h1>
-              Hola, soy Kevin <br />
-              Desarrollador Web
-            </h1>
-            <p>
-              Soy un desarrollador web apasionado por crear experiencias
-              digitales únicas. Me encanta aprender nuevas tecnologías y mejorar
-              mis habilidades constantemente.
-            </p>
-            <a href="../cv/MI CV.pdf" class="btn-cv" download>Descargar CV</a>
+    <main>
+      <section id="inicio" class="inicio">
+        <div class="texto">
+          <h1>Kevin Ballesteros, desarrollador de software</h1>
+          <p class="frase">Hago <span id="frase">páginas web para negocios</span></p>
+          <p>Terminé la carrera de Ingeniería de Sistemas en UNIMINUTO y estoy en espera de la graduación. Trabajo desde Girardot, Colombia.</p>
+          <div class="acciones">
+            <a class="boton" href="#proyectos">Ver proyectos</a>
+            <button class="boton borde" type="button" data-galeria="cv">Ver hoja de vida</button>
           </div>
         </div>
-        <div class="figura1">
-          <div class="foto_perfil">
-            <img src="./img/prado.jpg" alt="Foto de perfil de Kevin" />
-          </div>
+        <div class="escena">
+          <div class="sol"></div>
+          <img class="flota f1" src="./img/proyectos/los-tanques.webp" alt="" />
+          <img class="flota f2" src="./img/proyectos/domi.webp" alt="" />
+          <img class="flota f3" src="./img/proyectos/dulce-sendero-celular.webp" alt="" />
+          <img class="retrato" src="./img/retrato.webp" alt="Retrato de Kevin Ballesteros" />
         </div>
-      </div>
-    </main>
+      </section>
 
-    <section id="habilidad">
-      <div class="cont_habilidades">
-        <h1>MIS HABILIDADES</h1>
-        <div class="habilidades">
-          <ul class="imag">
-            <li class="html"><i class="bx bxl-html5"> </i><span>HTML</span></li>
-            <li class="css"><i class="bx bxl-css3"></i> <span>CSS</span></li>
-            <li class="javascrip">
-              <i class="bx bxl-javascript"></i><span>JAVASCRIPT</span>
-            </li>
-            <li class="python">
-              <i class="bx bxl-python"></i><span>PYTHON</span>
-            </li>
-            <li class="sql">
-              <img src="./img/servidor-sql.png" alt="" /> <span>SQL</span>
-            </li>
-            <li class="react_native">
-              <i class="bx bxl-react"></i> <span>REACT NATIVE</span>
-            </li>
+      <div class="cinta" aria-hidden="true"><ul><li>Python</li><li>FastAPI</li><li>SQL</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub</li><li>SonarQube</li><li>Netlify</li><li>Make</li><li>Slack</li></ul><ul><li>Python</li><li>FastAPI</li><li>SQL</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub</li><li>SonarQube</li><li>Netlify</li><li>Make</li><li>Slack</li></ul></div>
 
-            <li class="html"><i class="bx bxl-html5"> </i><span>HTML</span></li>
-            <li class="css"><i class="bx bxl-css3"></i> <span>CSS</span></li>
-            <li class="javascrip">
-              <i class="bx bxl-javascript"></i><span>JAVASCRIPT</span>
-            </li>
-            <li class="python">
-              <i class="bx bxl-python"></i><span>PYTHON</span>
-            </li>
-            <li class="sql">
-              <img src="./img/servidor-sql.png" alt="" /> <span>SQL</span>
-            </li>
-            <li class="react_native">
-              <i class="bx bxl-react"></i> <span>REACT NATIVE</span>
-            </li>
+      <section id="proyectos" class="proyectos">
+        <div class="titulo">
+          <h2>Proyectos que he construido</h2>
+          <p>Toca una pantalla para verla completa.</p>
+          <button id="pausa" class="boton borde" type="button" aria-pressed="false">Pausar movimiento</button>
+        </div>
+        <article class="proyecto mb" id="michael-burgers">
+          <div class="info">
+            <p class="tipo">Página web y menú digital</p>
+            <h3>Michael Burger's</h3>
+            <p>La carta completa de un restaurante de hamburguesas en Girardot, con el ambiente de su local en cada sección.</p>
+            <ul><li>Menú por categorías con buscador, fotos y precios</li><li>Carrito y pedido por WhatsApp</li><li>Panel para que el dueño cambie productos y precios</li></ul>
+            <p class="tec">HTML5, CSS3, JavaScript, Supabase y Netlify</p>
+            <div class="acciones"><a class="boton" href="https://michaelburgers.netlify.app/" target="_blank" rel="noopener">Visitar el sitio</a><button class="boton borde" type="button" data-galeria="michael-burgers">Ver capturas</button></div>
+          </div>
+          <button class="pantallas" type="button" data-galeria="michael-burgers" aria-label="Ver capturas de Michael Burger's">
+            <span class="navegador"><span class="barra"><i></i><i></i><i></i></span><span class="vista pan"><img src="./img/proyectos/michael-burgers.webp" alt="Michael Burger's en computador" loading="lazy" /></span></span>
+            <span class="celular"><span class="vista pan"><img src="./img/proyectos/michael-burgers-celular.webp" alt="Michael Burger's en celular" loading="lazy" /></span></span>
+          </button>
+        </article>
+        <article class="proyecto ds" id="dulce-sendero">
+          <div class="info">
+            <p class="tipo">Página web y domicilios</p>
+            <h3>Dulce Sendero</h3>
+            <p>La página de un negocio de fresas con crema y postres de Girardot, con carta, historia del negocio y pedidos en línea.</p>
+            <ul><li>Carta por categorías con tamaños y toppings</li><li>Pedido en tres pasos, con ubicación y forma de pago</li><li>Sección de temporada con cuenta regresiva</li></ul>
+            <p class="tec">HTML5, CSS3, JavaScript y Supabase</p>
+            <div class="acciones"><a class="boton" href="https://dulcesenderogirardot.com/" target="_blank" rel="noopener">Visitar el sitio</a><button class="boton borde" type="button" data-galeria="dulce-sendero">Ver capturas</button></div>
+          </div>
+          <button class="pantallas" type="button" data-galeria="dulce-sendero" aria-label="Ver capturas de Dulce Sendero">
+            <span class="navegador"><span class="barra"><i></i><i></i><i></i></span><span class="vista pan"><img src="./img/proyectos/dulce-sendero.webp" alt="Dulce Sendero en computador" loading="lazy" /></span></span>
+            <span class="celular"><span class="vista pan"><img src="./img/proyectos/dulce-sendero-celular.webp" alt="Dulce Sendero en celular" loading="lazy" /></span></span>
+          </button>
+        </article>
+        <article class="proyecto sw" id="solucionesbz-web">
+          <div class="info">
+            <p class="tipo">Plataforma web para Tavo's Auto Glass</p>
+            <h3>Soluciones BZ</h3>
+            <p>La plataforma que desarrollé para una empresa de vidrios automotrices en Estados Unidos.</p>
+            <ul><li>Cotizaciones, citas y ventas en un mismo sistema</li><li>Ingreso por empresa, con código de verificación al correo</li><li>Página pública con servicios y planes</li></ul>
+            <p class="tec">Python, FastAPI, PostgreSQL, HTML5 y CSS3</p>
+            <div class="acciones"><a class="boton" href="https://solucionesbz.netlify.app/" target="_blank" rel="noopener">Visitar el sitio</a><button class="boton borde" type="button" data-galeria="solucionesbz-web">Ver capturas</button></div>
+          </div>
+          <button class="pantallas" type="button" data-galeria="solucionesbz-web" aria-label="Ver capturas de Soluciones BZ">
+            <span class="navegador"><span class="barra"><i></i><i></i><i></i></span><span class="vista pan"><img src="./img/proyectos/solucionesbz-web.webp" alt="Soluciones BZ en computador" loading="lazy" /></span></span>
+            <span class="celular"><span class="vista pan"><img src="./img/proyectos/solucionesbz-web-celular.webp" alt="Soluciones BZ en celular" loading="lazy" /></span></span>
+          </button>
+        </article>
+        <article class="proyecto lt" id="los-tanques">
+          <div class="info">
+            <p class="tipo">Página web y menú digital</p>
+            <h3>Los Tanques Grill's</h3>
+            <p>Menú y domicilios para una parrilla de hamburguesas, con una imagen oscura que parte de la foto real del local.</p>
+            <ul><li>Platos destacados y menú con buscador</li><li>Pedido por WhatsApp, a domicilio o para recoger</li><li>Panel administrativo para el cliente</li></ul>
+            <p class="tec">HTML5, CSS3, JavaScript y Supabase</p>
+            <div class="acciones"><a class="boton" href="https://los-tanques.netlify.app/" target="_blank" rel="noopener">Visitar el sitio</a><button class="boton borde" type="button" data-galeria="los-tanques">Ver capturas</button></div>
+          </div>
+          <button class="pantallas" type="button" data-galeria="los-tanques" aria-label="Ver capturas de Los Tanques Grill's">
+            <span class="navegador"><span class="barra"><i></i><i></i><i></i></span><span class="vista pan"><img src="./img/proyectos/los-tanques.webp" alt="Los Tanques Grill's en computador" loading="lazy" /></span></span>
+            <span class="celular"><span class="vista pan"><img src="./img/proyectos/los-tanques-celular.webp" alt="Los Tanques Grill's en celular" loading="lazy" /></span></span>
+          </button>
+        </article>
+        <article class="proyecto dm" id="domi">
+          <div class="info">
+            <p class="tipo">Directorio de domicilios</p>
+            <h3>Domi.com</h3>
+            <p>Reúne en un solo lugar los negocios de Girardot que llevan a domicilio, con buscador y categorías.</p>
+            <ul><li>Empresas por categoría, con horario y catálogo</li><li>Aviso de qué negocios están abiertos ahora</li><li>Panel para administrar empresas y promociones</li></ul>
+            <p class="tec">HTML5, CSS3, JavaScript y Supabase</p>
+            <div class="acciones"><button class="boton borde" type="button" data-galeria="domi">Ver capturas</button></div><p class="nota">Las capturas son de la versión de muestra, con empresas de ejemplo.</p>
+          </div>
+          <button class="pantallas" type="button" data-galeria="domi" aria-label="Ver capturas de Domi.com">
+            <span class="navegador"><span class="barra"><i></i><i></i><i></i></span><span class="vista pan"><img src="./img/proyectos/domi.webp" alt="Domi.com en computador" loading="lazy" /></span></span>
+            <span class="celular"><span class="vista pan"><img src="./img/proyectos/domi-celular.webp" alt="Domi.com en celular" loading="lazy" /></span></span>
+          </button>
+        </article>
+      </section>
+
+      <section class="otros">
+        <h2>Primeros proyectos</h2>
+        <div class="rejilla">
+          <article>
+            <img src="./img/proyectos/pagina-restaurante.webp" alt="Portada amarilla con una hamburguesa" loading="lazy" />
+            <h3>Página de restaurante</h3>
+            <p>Secciones del negocio, menú y formulario de contacto.</p>
+            <a href="https://github.com/KEVINBZ0217/pagina-de-restaurante" target="_blank" rel="noopener">Ver código en GitHub</a>
+          </article>
+          <article>
+            <img src="./img/proyectos/login.webp" alt="Formulario de inicio de sesión sobre un fondo espacial" loading="lazy" />
+            <h3>Login seguro</h3>
+            <p>Valida usuario y contraseña en SQL y bloquea la inyección SQL.</p>
+            <a href="https://github.com/KEVINBZ0217/login-basico-" target="_blank" rel="noopener">Ver código en GitHub</a>
+          </article>
+          <article>
+            <img class="alta" src="./img/proyectos/comandas.webp" alt="Pantalla de ingreso de la app de La Fabbrica del Helado" loading="lazy" />
+            <h3>App de comandas</h3>
+            <p>Toma de pedidos y usuario administrador para un restaurante.</p>
+            <a href="https://github.com/KEVINBZ0217/programa-para-un-restaurante" target="_blank" rel="noopener">Ver código en GitHub</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="servicios" class="servicios">
+        <h2>Servicios</h2>
+        <ul>
+          <li><h3>Desarrollo web</h3><p>Páginas modernas que se adaptan a computador y celular, con HTML, CSS y JavaScript. Pueden incluir panel administrativo y pedidos por WhatsApp.</p></li>
+          <li><h3>Aplicaciones móviles</h3><p>Aplicaciones multiplataforma para iOS y Android con React Native.</p></li>
+          <li><h3>Desarrollo con Python</h3><p>Software a la medida, automatizaciones y soluciones de backend con APIs y bases de datos.</p></li>
+        </ul>
+        <a class="boton" href="#contacto">Pedir una cotización</a>
+      </section>
+
+      <section id="experiencia" class="experiencia">
+        <h2>Experiencia</h2>
+        <ol>
+          <li>
+            <p class="fecha">2026 a hoy</p>
+            <div><h3>Desarrollador web independiente</h3><p class="lugar">Girardot, Colombia</p></div>
+            <p>Páginas web para restaurantes, con panel administrativo a la medida, base de datos en Supabase y despliegue continuo en Netlify.</p>
+          </li>
+          <li>
+            <p class="fecha">Oct 2025 a hoy</p>
+            <div><h3>Desarrollador ERP/CRM y soporte de TI</h3><p class="lugar">Tavo's Auto Glass, Estados Unidos (remoto)</p></div>
+            <p>Sistema interno de cotizaciones, citas y ventas con base de datos SQL. Automatizaciones en Make con Slack, y soporte de correo, Slack y telefonía VoIP.</p>
+          </li>
+          <li>
+            <p class="fecha">Ago a nov 2026</p>
+            <div><h3>Practicante de Ingeniería de Sistemas</h3><p class="lugar">SER Regionales, Girardot</p></div>
+            <p>Documentación técnica, diagnóstico, pruebas y mantenimiento preventivo de equipos de cómputo.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="habilidad" class="habilidades">
+        <h2>Con qué trabajo</h2>
+        <dl>
+          <div><dt>Lenguajes</dt><dd>Python, SQL, HTML5, CSS3 y JavaScript</dd></div>
+          <div><dt>Backend y datos</dt><dd>FastAPI, MySQL, PostgreSQL (básico) y Supabase</dd></div>
+          <div><dt>Herramientas y calidad</dt><dd>Git, GitHub, Visual Studio Code, SonarQube, Netlify, Make y Slack</dd></div>
+          <div><dt>Soporte de TI</dt><dd>Diagnóstico de hardware, mantenimiento preventivo y atención a usuarios</dd></div>
+        </dl>
+      </section>
+
+      <section id="sobre_mi" class="sobre">
+        <img src="./img/kevin-bogota.webp" alt="Kevin frente a una rueda de la fortuna" loading="lazy" />
+        <div>
+          <h2>Sobre mí</h2>
+          <p>Soy Kevin Javier Ballesteros Zárate. Me enfoco en aplicaciones web, paneles administrativos y soluciones SaaS, y también apoyo la operación tecnológica de una empresa en Estados Unidos.</p>
+          <p>Estoy disponible para trabajo remoto o híbrido, y para trasladarme a Bogotá o Medellín. Hablo español nativo e inglés básico.</p>
+          <h3>Ingeniería de Sistemas, UNIMINUTO</h3>
+          <ol class="pasos">
+            <li class="listo"><strong>Carrera</strong><span>Terminada</span></li>
+            <li><strong>Graduación</strong><span>En espera</span></li>
+            <li><strong>Tarjeta profesional</strong><span>Después del grado</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contacto" class="contacto">
+        <div>
+          <h2>Hablemos de tu proyecto</h2>
+          <p>Escribe el mensaje y ábrelo en WhatsApp, o búscame por aquí:</p>
+          <ul>
+            <li><a href="mailto:kevinballesteros17@gmail.com">kevinballesteros17@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/kevin-javier-ballesteros-zarate-a624091a9" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/KEVINBZ0217?tab=repositories" target="_blank" rel="noopener">GitHub</a></li>
           </ul>
         </div>
+        <form id="formWhatsapp">
+          <label for="nombre">Tu nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" />
+          <label for="mensaje">Tu mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+          <a id="enviar" class="boton" href="https://wa.me/573143582054" target="_blank" rel="noopener">Abrir en WhatsApp</a>
+        </form>
+      </section>
+    </main>
+
+    <footer><p>Kevin Ballesteros, Girardot, Colombia</p><a href="#inicio">Volver arriba</a></footer>
+
+    <dialog id="galeria" aria-labelledby="galeria-titulo">
+      <div class="cabeza">
+        <h2 id="galeria-titulo"></h2>
+        <a id="descargar" class="boton" href="../cv/MI%20CV.pdf" download="Hoja de vida - Kevin Ballesteros.pdf" hidden>Descargar PDF</a>
+        <button id="cerrar" class="boton borde" type="button">Cerrar</button>
       </div>
-    </section>
+      <div id="galeria-fotos" tabindex="0"></div>
+    </dialog>
 
-    <section id="sobre_mi" class="sobre_mi">
-      <div class="cont_sobremi">
-        <div class="cont_foto_sobre_mi">
-          <img class="imagen1" src="./img/sobremi.jpg" alt="Foto sobre mi" />
-        </div>
-
-        <div class="contenido_sobre_mi">
-          <h1 id="sobre_mi">SOBRE MI</h1>
-          <h3>Kevin Javier Ballesteros Zárate</h3>
-          <p>
-            ¡Hola! Tengo 20 años y actualmente curso octavo semestre de
-            Ingeniería de Sistemas. Me apasiona la programación y disfruto
-            aprender constantemente sobre nuevas tecnologías.
-          </p>
-          <p>
-            Tengo experiencia en Python, HTML, CSS, algo de JavaScript y PHP.
-            Manejo bases de datos con MySQL Workbench y recientemente he
-            trabajado con React Native, lo que me ha permitido desarrollar
-            interfaces móviles modernas.
-          </p>
-          <p>
-            Me considero una persona comprometida, adaptable y con muchas ganas
-            de aprender y aportar valor en cada proyecto.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN PROYECTOS -->
-    <section id="proyectos" class="proyectos">
-      <h2>Mis Proyectos</h2>
-      <div class="grid-proyectos">
-        <!-- Proyecto 1 -->
-        <div class="card">
-          <div class="card-img">
-            <img src="./img/pagina de restaurante.png" alt="Proyecto 1" />
-            <div class="overlay">
-              <p>
-                este proyecto trata de una pagina web hecha para un restaurante
-                donde se encuentra diferentes apartados a cerca del restaurante
-                tambien cuenta con su menu y un formulario de comunicacion.
-              </p>
-            </div>
-          </div>
-          <button
-            onclick="window.open('https://github.com/KEVINBZ0217/pagina-de-restaurante','_blank')"
-          >
-            Ver Proyecto
-          </button>
-        </div>
-
-        <!-- Proyecto 2 -->
-        <div class="card">
-          <div class="card-img">
-            <img src="./img/login sin inyeccion.png" alt="Proyecto 2" />
-            <div class="overlay">
-              <p>
-                es un login conectado a una base de datos sql donde se valida
-                que el usuario y la contraseña sean correctos y no permita la
-                inyeccion sql.
-              </p>
-            </div>
-          </div>
-          <button
-            onclick="window.open('https://github.com/KEVINBZ0217/login-basico-','_blank')"
-          >
-            Ver Proyecto
-          </button>
-        </div>
-
-        <!-- Proyecto 3 -->
-        <div class="card">
-          <div class="card-img">
-            <img src="./img/restaurante imagen.jpg" alt="Proyecto 3" />
-            <div class="overlay">
-              <p>
-                plataforma para un restaurante, cuenta con comanda tambien
-                cuenta con ususario administrador con diferentes opciones que
-                podria ejecutar.
-              </p>
-            </div>
-          </div>
-          <button
-            onclick="window.open('https://github.com/KEVINBZ0217/programa-para-un-restaurante.git','_blank')"
-          >
-            Ver Proyecto
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <section class="contacto">
-      <h2>Contacto</h2>
-      <form id="formWhatsapp">
-        <div class="campo">
-          <label for="nombre">Nombre:</label>
-          <input
-            type="text"
-            id="nombre"
-            name="nombre"
-            placeholder="Tu nombre"
-            required
-          />
-        </div>
-
-        <div class="campo">
-          <label for="mensaje">Descripción:</label>
-          <textarea
-            id="mensaje"
-            name="mensaje"
-            placeholder="Escribe tu mensaje..."
-            required
-          ></textarea>
-        </div>
-
-        <button type="submit" class="btn">Contactar</button>
-      </form>
-    </section>
-
-    <script>
-      document
-        .getElementById("formWhatsapp")
-        .addEventListener("submit", function (e) {
-          e.preventDefault();
-
-          let nombre = document.getElementById("nombre").value;
-          let mensaje = document.getElementById("mensaje").value;
-
-          let telefono = "573143582054";
-
-          let url = `https://wa.me/${telefono}?text=👋 Hola, soy ${nombre}.%0A${mensaje}`;
-
-          window.open(url, "_blank");
-        });
-
-      const sections = document.querySelectorAll("section, main");
-
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("show");
-              entry.target.classList.remove("hide");
-            } else {
-              entry.target.classList.remove("show");
-              entry.target.classList.add("hide");
-            }
-          });
-        },
-        { threshold: 0.2 } // Se activa cuando el 20% de la sección es visible
-      );
-
-      sections.forEach((sec) => observer.observe(sec));
-    </script>
+    <script src="./js/index.js"></script>
   </body>
 </html>
