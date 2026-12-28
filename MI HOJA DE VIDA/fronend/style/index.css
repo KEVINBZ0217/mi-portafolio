@@ -42,6 +42,10 @@ a { color: inherit; }
 .boton[hidden] { display: none; }
 .acciones { display: flex; flex-wrap: wrap; gap: 12px; }
 
+.visitar { gap: 8px; font-size: 18px; padding: 14px 26px; }
+.visitar svg { transition: transform 0.2s; }
+.visitar:hover svg { transform: translate(3px, -3px); }
+
 /* Menú */
 .menu {
   position: sticky; top: 0; z-index: 20;
