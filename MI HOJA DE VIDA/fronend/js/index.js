@@ -156,6 +156,9 @@
       const [titulo, fotos] = galerias[b.dataset.galeria];
       $("galeria-titulo").textContent = titulo;
       $("descargar").hidden = b.dataset.galeria !== "cv";
+      const sitio = document.querySelector(`[data-sitio="${b.dataset.galeria}"]`);
+      $("ir-sitio").hidden = !sitio;
+      if (sitio) $("ir-sitio").href = sitio.href;
       $("galeria-fotos").replaceChildren(
         ...fotos.map((src, n) => Object.assign(new Image(), { src, alt: `${titulo}, imagen ${n + 1}` }))
       );
