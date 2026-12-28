@@ -22,25 +22,29 @@
         <a href="#sobre_mi">Sobre mí</a>
         <a href="#contacto">Contacto</a>
       </nav>
+      <div class="avance"></div>
     </header>
 
     <main>
       <section id="inicio" class="inicio">
-        <div class="texto">
-          <h1>Kevin Ballesteros, desarrollador de software</h1>
+        <div class="luz"></div>
+        <h1><span>Kevin</span> <span>Ballesteros</span></h1>
+        <div class="presenta">
+          <h2>Desarrollador de software</h2>
           <p class="frase">Hago <span id="frase">páginas web para negocios</span></p>
-          <p>Terminé la carrera de Ingeniería de Sistemas en UNIMINUTO y estoy en espera de la graduación. Trabajo desde Girardot, Colombia.</p>
-          <div class="acciones">
-            <a class="boton" href="#proyectos">Ver proyectos</a>
-            <button class="boton borde" type="button" data-galeria="cv">Ver hoja de vida</button>
-          </div>
+          <p>Terminé la carrera de Ingeniería de Sistemas en UNIMINUTO y estoy en espera de la graduación.</p>
         </div>
-        <div class="escena">
-          <div class="sol"></div>
-          <img class="flota f1" src="./img/proyectos/los-tanques.webp" alt="" />
-          <img class="flota f2" src="./img/proyectos/domi.webp" alt="" />
-          <img class="flota f3" src="./img/proyectos/dulce-sendero-celular.webp" alt="" />
-          <img class="retrato" src="./img/retrato.webp" alt="Retrato de Kevin Ballesteros" />
+        <div id="escena" class="escena">
+          <div class="marco m1"></div>
+          <div class="marco m2"></div>
+          <img class="retrato" src="./img/retrato.webp" alt="Retrato de Kevin Ballesteros" draggable="false" />
+          <div id="orbita" aria-hidden="true"><button type="button" tabindex="-1" data-galeria="michael-burgers"><img src="./img/inicio/michael-burgers.webp" alt="" draggable="false" /></button><button type="button" tabindex="-1" data-galeria="dulce-sendero"><img src="./img/inicio/dulce-sendero.webp" alt="" draggable="false" /></button><button type="button" tabindex="-1" data-galeria="solucionesbz-web"><img src="./img/inicio/solucionesbz-web.webp" alt="" draggable="false" /></button><button type="button" tabindex="-1" data-galeria="los-tanques"><img src="./img/inicio/los-tanques.webp" alt="" draggable="false" /></button><button type="button" tabindex="-1" data-galeria="domi"><img src="./img/inicio/domi.webp" alt="" draggable="false" /></button></div>
+        </div>
+        <div class="lado">
+          <a class="boton" href="#proyectos">Ver proyectos</a>
+          <button class="boton borde" type="button" data-galeria="cv">Ver hoja de vida</button>
+          <p>Girardot, Colombia. Disponible para trabajo remoto o híbrido.</p>
+          <button class="pausa" type="button" data-pausa aria-pressed="false">Pausar movimiento</button>
         </div>
       </section>
 
@@ -50,7 +54,7 @@
         <div class="titulo">
           <h2>Proyectos que he construido</h2>
           <p>Toca una pantalla para verla completa.</p>
-          <button id="pausa" class="boton borde" type="button" aria-pressed="false">Pausar movimiento</button>
+          <button class="boton borde" type="button" data-pausa aria-pressed="false">Pausar movimiento</button>
         </div>
         <article class="proyecto mb" id="michael-burgers">
           <div class="info">
