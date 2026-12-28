@@ -32,39 +32,112 @@
   );
   document.querySelectorAll(".pantallas").forEach((p) => pantallas.observe(p));
 
-  // Frase que cambia y profundidad del inicio
+  // Botones para pausar todo el movimiento
+  let quieto = calma;
+  const pausas = document.querySelectorAll("[data-pausa]");
+  pausas.forEach((b) =>
+    b.addEventListener("click", () => {
+      quieto = !quieto;
+      document.body.classList.toggle("quieto", quieto);
+      pausas.forEach((p) => {
+        p.setAttribute("aria-pressed", quieto);
+        p.textContent = quieto ? "Reanudar movimiento" : "Pausar movimiento";
+      });
+    })
+  );
+
+  // Frase que se escribe sola
   const frases = [
     "páginas web para negocios",
     "paneles administrativos",
     "APIs con Python y FastAPI",
     "automatizaciones con Make",
   ];
-  let quieto = false;
-  let i = 0;
-  if (!calma) {
-    setInterval(() => {
-      if (quieto || document.hidden) return;
-      i = (i + 1) % frases.length;
-      const f = $("frase");
-      f.textContent = frases[i];
-      f.classList.remove("cambia");
-      void f.offsetWidth;
-      f.classList.add("cambia");
-    }, 2800);
+  let n = 0;
+  let letras = frases[0].length;
+  let borrando = true;
+  const escribir = () => {
+    let espera = borrando ? 28 : 55;
+    if (!quieto && !document.hidden) {
+      letras += borrando ? -1 : 1;
+      if (letras === 0) {
+        borrando = false;
+        n = (n + 1) % frases.length;
+      }
+      $("frase").textContent = frases[n].slice(0, letras);
+      if (!borrando && letras === frases[n].length) {
+        borrando = true;
+        espera = 2200;
+      }
+    }
+    setTimeout(escribir, espera);
+  };
+  if (!calma) setTimeout(escribir, 2600);
 
-    const inicio = $("inicio");
-    const escena = inicio.querySelector(".escena");
-    inicio.addEventListener("pointermove", (e) => {
-      if (quieto || e.pointerType === "touch") return;
-      escena.style.setProperty("--x", (e.clientX / innerWidth - 0.5).toFixed(3));
-      escena.style.setProperty("--y", (e.clientY / innerHeight - 0.5).toFixed(3));
+  // Proyectos en órbita: giran solos, se arrastran y se tocan para abrirlos
+  const inicio = $("inicio");
+  const escena = $("escena");
+  const tarjetas = [...$("orbita").children];
+  let giro = 0.35;
+  let impulso = 0;
+  let arrastre = null;
+  let movido = 0;
+  let visible = true;
+  const colocar = () => {
+    const ancho = escena.clientWidth;
+    const radio = Math.min(ancho * 0.36, 330);
+    tarjetas.forEach((t, k) => {
+      const a = giro + (k * 2 * Math.PI) / tarjetas.length;
+      const x = Math.sin(a);
+      const z = Math.cos(a); // 1 adelante, -1 atrás
+      t.style.transform =
+        `translate(-50%, -50%) translate(${x * radio}px, ${z * escena.clientHeight * 0.2}px) ` +
+        `scale(${0.78 + z * 0.22}) rotateY(${x * 32}deg) rotateZ(${x * -4}deg)`;
+      t.style.zIndex = Math.round(50 + z * 40 + (z >= 0 ? 1 : -1));
+      t.style.setProperty("--sombra", ((1 - z) * 0.28).toFixed(2));
     });
-  }
-  $("pausa").addEventListener("click", () => {
-    quieto = !quieto;
-    document.body.classList.toggle("quieto", quieto);
-    $("pausa").setAttribute("aria-pressed", quieto);
-    $("pausa").textContent = quieto ? "Reanudar movimiento" : "Pausar movimiento";
+  };
+  new ResizeObserver(colocar).observe(escena);
+  new IntersectionObserver(([e]) => (visible = e.isIntersecting)).observe(escena);
+  let antes = 0;
+  const animar = (ahora) => {
+    const dt = Math.min(ahora - antes, 50);
+    antes = ahora;
+    if (visible && !arrastre && (!quieto || Math.abs(impulso) > 0.00002)) {
+      giro += (quieto ? 0 : 0.00032 * dt) + impulso * dt;
+      impulso *= 0.95;
+      colocar();
+    }
+    requestAnimationFrame(animar);
+  };
+  requestAnimationFrame(animar);
+
+  escena.addEventListener("pointerdown", (e) => {
+    arrastre = { x: e.clientX, t: e.timeStamp };
+    movido = 0;
+    impulso = 0;
+  });
+  addEventListener("pointermove", (e) => {
+    if (!arrastre) return;
+    const dx = e.clientX - arrastre.x;
+    const dt = Math.max(e.timeStamp - arrastre.t, 1);
+    movido += Math.abs(dx);
+    giro += dx * 0.005;
+    impulso = calma ? 0 : Math.max(-0.006, Math.min(0.006, (dx * 0.005) / dt));
+    arrastre = { x: e.clientX, t: e.timeStamp };
+    colocar();
+  });
+  const soltar = () => (arrastre = null);
+  addEventListener("pointerup", soltar);
+  addEventListener("pointercancel", soltar);
+  // Si se arrastró, el clic no abre la captura
+  escena.addEventListener("click", (e) => movido > 8 && e.stopPropagation(), true);
+
+  // La luz del fondo sigue el puntero
+  inicio.addEventListener("pointermove", (e) => {
+    if (quieto || e.pointerType === "touch") return;
+    inicio.style.setProperty("--x", (e.clientX / innerWidth - 0.5).toFixed(3));
+    inicio.style.setProperty("--y", (e.clientY / innerHeight - 0.5).toFixed(3));
   });
 
   // Capturas y hoja de vida en grande
