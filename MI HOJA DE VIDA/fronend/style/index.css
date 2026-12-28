@@ -147,14 +147,6 @@ a { color: inherit; }
 .pantallas:hover .navegador { transform: translate(-6px, -6px); }
 .pantallas:hover .celular { transform: translate(6px, -10px) rotate(2deg); }
 
-/* Primeros proyectos */
-.otros, .experiencia, .habilidades, .sobre { padding: clamp(48px, 7vw, 96px) var(--lado); }
-.rejilla { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 32px; }
-.rejilla article { display: grid; gap: 10px; align-content: start; }
-.rejilla img { width: 100%; aspect-ratio: 2/1; object-fit: cover; border-radius: 12px; margin-bottom: 8px; }
-.rejilla .alta { object-fit: contain; background: #2f74e8; }
-.rejilla a { color: var(--lila); font-weight: 600; padding: 10px 0; }
-
 /* Servicios */
 .servicios { padding: clamp(48px, 7vw, 96px) var(--lado); background: #6d28d9; color: #fff; }
 .servicios ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 32px 0; }
@@ -163,6 +155,7 @@ a { color: inherit; }
 .servicios .boton, .contacto .boton { background: #fff; border-color: #fff; color: #3b1380; }
 
 /* Experiencia */
+.experiencia, .habilidades, .sobre { padding: clamp(48px, 7vw, 96px) var(--lado); }
 .experiencia { background: var(--panel); }
 .experiencia ol { margin-top: 32px; }
 .experiencia li { display: grid; grid-template-columns: 2fr 5fr 6fr; gap: 12px 32px; padding: 26px 0; border-top: 1px solid var(--linea); }
@@ -238,13 +231,13 @@ dialog::backdrop { background: #0d0d0fe0; }
   .lado { display: flex; flex-wrap: wrap; padding-top: 18px; }
   .lado p { display: none; }
   .escena { height: 370px; margin-top: 6px; }
-  .rejilla, .servicios ul, .habilidades dl { grid-template-columns: minmax(0, 1fr); }
+  .servicios ul, .habilidades dl { grid-template-columns: minmax(0, 1fr); }
   .titulo { grid-template-columns: minmax(0, 1fr); justify-items: start; }
 }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .avance { animation: avanza linear both; animation-timeline: scroll(root); }
-    .otros article, .experiencia li, .habilidades dl div, .sobre > * {
+    .experiencia li, .habilidades dl div, .sobre > * {
       animation: sube linear both; animation-timeline: view(); animation-range: entry 0% entry 90%;
     }
   }
